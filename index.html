@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Watermelon Supply</title>
+        <style>
+            html, body {
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                background: red;
+                min-height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border: 10px solid green;
+                box-sizing: border-box;
+            }
+            body > * {
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <h2>Monthly Subscription of World's Best Watermelons</h2>
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="type">Watermelon Type:</label>
+                <select id="type" name="type" required>
+                    <option value="seedless">Seedless</option>
+                    <option value="seeded">Seeded</option>
+                </select><br><br>
+                <label for="email">Email Address:</label>
+                <input type="text" id="email" name="email" ><br><br>
+
+                <label for="address">Delivery Address:</label>
+                <input type="text" id="address" name="address" required><br><br>
+
+                <label for="quantity">Watermelons per Month:</label>
+                <select id="quantity" name="quantity">
+                <option value="10">10 watermelons</option>
+                <option value="20">20 watermelons</option>
+                <option value="30">30 watermelons</option>
+                </select><br><br>
+
+                <button type="submit">Subscribe Now</button>
+            </form>
+            <p>Get fresh watermelons delivered to your doorstep every month. Cancel anytime.</p>
+        </div>
+    </body>
+</html>
